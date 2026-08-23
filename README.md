@@ -5,3 +5,6 @@ To play:
 Press the play button.
 Use WASD to control the car.
 Press C to switch between first person and third person.
+
+
+note: the assets are obtained from Unity's Junior Programmer Pathway.
